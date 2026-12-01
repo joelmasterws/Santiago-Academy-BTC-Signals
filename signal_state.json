@@ -3304,8 +3304,8 @@
       "win_pdf_posted": "1565736187585364188"
     },
     "5ac511c7b122a6e06b6a577b": {
-      "activated_at": null,
-      "closed_at": null,
+      "activated_at": "2026-11-30T15:59:59.999000+00:00",
+      "closed_at": "2026-11-30T18:29:59.999000+00:00",
       "entry": 6.353,
       "entry_zone": [
         6.353,
@@ -3318,14 +3318,15 @@
       ],
       "id": "5ac511c7b122a6e06b6a577b",
       "issued_at": "2026-11-30T15:43:17.100662+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-11-30T18:29:59.999000+00:00",
       "message_id": "1576986986877681854",
-      "result": null,
-      "result_posted": false,
+      "result": "LOSS",
+      "result_pdf_eligible": true,
+      "result_posted": "1577204774242226228",
       "side": "BEARISH",
-      "status": "WAITING",
+      "status": "CLOSED",
       "stop": 6.368440732222378,
-      "stop_at": null,
+      "stop_at": "2026-11-30T18:29:59.999000+00:00",
       "symbol": "AVAX",
       "targets": [
         6.337559267777621,
