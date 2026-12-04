@@ -4837,26 +4837,27 @@
       "win_extra_discord_posted": "1563259537576960145"
     },
     "ace88b121c00557ef25f73c4": {
-      "activated_at": null,
-      "closed_at": null,
+      "activated_at": "2026-12-04T13:59:59.999000+00:00",
+      "closed_at": "2026-12-04T18:14:59.999000+00:00",
       "entry": 65.9,
       "entry_zone": [
         65.9,
         65.9894748996438
       ],
       "hit_at": [
-        null,
-        null,
-        null
+        "2026-12-04T14:44:59.999000+00:00",
+        "2026-12-04T15:44:59.999000+00:00",
+        "2026-12-04T18:14:59.999000+00:00"
       ],
       "id": "ace88b121c00557ef25f73c4",
       "issued_at": "2026-12-04T13:39:33.843979+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-04T18:14:59.999000+00:00",
       "message_id": "1578405402746429440",
-      "result": null,
-      "result_posted": false,
+      "result": "WIN",
+      "result_pdf_eligible": true,
+      "result_posted": "1578526356260786187",
       "side": "BEARISH",
-      "status": "WAITING",
+      "status": "CLOSED",
       "stop": 66.79474899643789,
       "stop_at": null,
       "symbol": "SOL",
