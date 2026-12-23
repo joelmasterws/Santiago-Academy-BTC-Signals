@@ -4109,8 +4109,8 @@
       "updates": []
     },
     "757048120adf01f9cbe7fffa": {
-      "activated_at": null,
-      "closed_at": null,
+      "activated_at": "2026-12-23T17:14:59.999000+00:00",
+      "closed_at": "2026-12-23T17:44:59.999000+00:00",
       "entry": 0.12506,
       "entry_zone": [
         0.12506,
@@ -4123,14 +4123,15 @@
       ],
       "id": "757048120adf01f9cbe7fffa",
       "issued_at": "2026-12-23T16:52:55.930162+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-23T17:44:59.999000+00:00",
       "message_id": "1585339434906419321",
-      "result": null,
-      "result_posted": false,
+      "result": "LOSS",
+      "result_pdf_eligible": true,
+      "result_posted": "1585414420463493232",
       "side": "BEARISH",
-      "status": "WAITING",
+      "status": "CLOSED",
       "stop": 0.12603562436337917,
-      "stop_at": null,
+      "stop_at": "2026-12-23T17:44:59.999000+00:00",
       "symbol": "ADA",
       "targets": [
         0.12408437563662084,
