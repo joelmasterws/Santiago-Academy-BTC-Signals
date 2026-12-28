@@ -2650,7 +2650,7 @@
       ]
     },
     "1110d66419e92279a3982624": {
-      "activated_at": null,
+      "activated_at": "2026-12-28T00:59:59.999000+00:00",
       "closed_at": null,
       "entry": 0.12394,
       "entry_zone": [
@@ -2658,18 +2658,19 @@
         0.12403628621474173
       ],
       "hit_at": [
-        null,
+        "2026-12-28T02:59:59.999000+00:00",
         null,
         null
       ],
       "id": "1110d66419e92279a3982624",
       "issued_at": "2026-12-27T23:19:45.176875+00:00",
-      "last_checked_at": null,
+      "last_checked_at": "2026-12-28T02:59:59.999000+00:00",
       "message_id": "1586886333354352650",
-      "result": null,
-      "result_posted": false,
+      "result": "WIN",
+      "result_pdf_eligible": true,
+      "result_posted": "1586943413826224401",
       "side": "BEARISH",
-      "status": "WAITING",
+      "status": "ACTIVE",
       "stop": 0.12490286214741739,
       "stop_at": null,
       "symbol": "ADA",
